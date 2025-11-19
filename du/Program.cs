@@ -1,1 +1,1 @@
-﻿dcinijcndf d 
+﻿Console.WriteLine();
